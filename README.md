@@ -1,1 +1,0 @@
-# ucberkeleyastronomy.github.io
